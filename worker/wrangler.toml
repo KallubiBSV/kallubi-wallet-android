@@ -1,0 +1,21 @@
+name = "kallubi-swap-proxy"
+main = "src/index.js"
+compatibility_date = "2026-01-15"
+workers_dev = false
+# Öffentliche Vorschau-Adressen aus (Maintainer-Ja 2.12. 19:39)
+preview_urls = false
+
+[vars]
+# Browser-Origins, die per CORS zugreifen duerfen (die native App sendet keinen Origin-Header und braucht kein CORS).
+ALLOWED_ORIGINS = "https://kallubi-bsv-explorer.de"
+# Notausschalter: "0" schaltet alle Swap-Endpunkte ab
+SWAP_ENABLED = "1"
+EXOLIX_ENABLED = "0"
+# Ratelimit je Besucher pro Minute (pro Worker-Instanz, siehe README) und fuer 'exchange' pro Stunde
+RATE_PER_MIN = "30"
+RATE_CREATE_PER_HOUR = "10"
+
+# Secrets (NICHT hier eintragen!): CHANGENOW_API_KEY (Kauf) und EXOLIX_API_KEY (Verkauf, existiert noch nicht)
+
+# Verkauf (BSV -> X) ueber Exolix: bleibt AUS ("0"), bis das Secret EXOLIX_API_KEY existiert und der Maintainer es freigibt.
+# Umschalten:  EXOLIX_ENABLED = "1"  (nur zusammen mit `wrangler secret put EXOLIX_API_KEY` wirksam)

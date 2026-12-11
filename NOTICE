@@ -1,0 +1,34 @@
+Kallubi BSV Wallet (Android)
+Copyright 2026 The Kallubi Authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Any earlier Kallubi Android wallet versions published under the MIT License
+remain available under the MIT License. This tree (1.0.4) is licensed under
+Apache-2.0.
+
+The name "Kallubi" and any associated logos are not licensed under the
+Apache License.
+
+Third-party components keep their own licences and are used unmodified.
+Notable dependencies:
+
+  - @bsv/sdk 2.4.1
+    Open BSV License Version 6 (NOT Apache-2.0, not OSI-approved).
+    Granted by BSV Association. The published npm package used here is not
+    Apache-2.0; only a later unpublished main branch of that project was
+    reported as relicensed.
+  - @noble/curves, @noble/hashes, @noble/ciphers
+    MIT  (c) Paul Miller
+  - expo and Expo modules     MIT  (c) 650 Industries, Inc. (Expo)
+  - react 19.2.3              MIT  (c) Meta Platforms, Inc. and affiliates
+  - react-native 0.86.2       MIT  (c) Meta Platforms, Inc. and affiliates
+  - buffer                    MIT
+
+The Android Gradle wrapper and some resource files bundled by the Expo /
+React Native toolchain are third-party code under their own licences
+(for example MIT for the Gradle wrapper scripts, Apache-2.0 for some
+Android resources). Those notices must be left in place.
+
+Their licence texts ship inside their packages or alongside the generated
+Android project files.

@@ -1,0 +1,13 @@
+{
+  "name": "kallubi-swap-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kleiner Cloudflare-Worker: haelt den ChangeNOW-API-Schluessel als Secret, gibt nur 5 feste Endpunkte frei. Kann kein Geld bewegen.",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "dev": "wrangler dev --local --port 8787",
+    "dry-run": "wrangler deploy --dry-run --outdir dist"
+  },
+  "devDependencies": { "wrangler": "^4" }
+}

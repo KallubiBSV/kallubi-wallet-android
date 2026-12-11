@@ -1,0 +1,2 @@
+gleich=5684 abweichend=0
+JVM scrypt N=2^15: 76 ms/Fall (120), PBKDF2 50000: 38 ms/Fall (60)

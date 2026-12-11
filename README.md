@@ -41,7 +41,7 @@ See [SECURITY.md](SECURITY.md). Keys never leave the device. There has been no p
 Needs Node.js 20+ and npm. An Android build also needs a JDK 17 and the Android SDK.
 
 ```bash
-git clone https://github.com/KallubiBSV/kallubi-wallet-android.git
+git clone https://github.com/Kallubi/kallubi-wallet-android.git
 cd kallubi-wallet-android
 npm ci
 npx expo start                 # development
